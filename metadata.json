@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Insurance Commission Dashboard",
+  "description": "A responsive and interactive dashboard to visualize insurance commission data. Allows for dynamic sorting of columns and provides key metrics on unique carriers.",
+  "requestFramePermissions": []
+}
